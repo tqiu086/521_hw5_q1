@@ -1,0 +1,52 @@
+[
+  {
+    "image": "mountain_bike.JPEG",
+    "predicted": "mountain_bike",
+    "probability": 0.9626092314720154,
+    "superpixels": 29,
+    "weighted_r2": 0.7047653510208937,
+    "top_jaccard_over_seeds": 0.7777777777777777,
+    "prob_without_top": 0.062262944877147675,
+    "prob_without_random": 0.7583945989608765
+  },
+  {
+    "image": "mousetrap.JPEG",
+    "predicted": "drumstick",
+    "probability": 0.12984439730644226,
+    "superpixels": 35,
+    "weighted_r2": 0.264527297198748,
+    "top_jaccard_over_seeds": 0.7777777777777777,
+    "prob_without_top": 0.0002541282447054982,
+    "prob_without_random": 0.05717110261321068
+  },
+  {
+    "image": "paintbrush.JPEG",
+    "predicted": "rule",
+    "probability": 0.23653759062290192,
+    "superpixels": 41,
+    "weighted_r2": 0.3415812943031844,
+    "top_jaccard_over_seeds": 0.6666666666666666,
+    "prob_without_top": 0.07854380458593369,
+    "prob_without_random": 0.25973519682884216
+  },
+  {
+    "image": "peacock.JPEG",
+    "predicted": "peacock",
+    "probability": 0.9899845123291016,
+    "superpixels": 30,
+    "weighted_r2": 0.7422735567279495,
+    "top_jaccard_over_seeds": 0.7777777777777777,
+    "prob_without_top": 0.5827098488807678,
+    "prob_without_random": 0.918290913105011
+  },
+  {
+    "image": "piggy_bank.JPEG",
+    "predicted": "pillow",
+    "probability": 0.3406038284301758,
+    "superpixels": 35,
+    "weighted_r2": 0.4425297245931846,
+    "top_jaccard_over_seeds": 0.7777777777777777,
+    "prob_without_top": 0.019372086971998215,
+    "prob_without_random": 0.2068096548318863
+  }
+]

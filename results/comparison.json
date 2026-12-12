@@ -1,0 +1,207 @@
+[
+  {
+    "image": "mountain_bike.JPEG",
+    "predicted": "mountain_bike",
+    "probability": 0.9626092314720154,
+    "superpixels": 29,
+    "abs_lime_vs_sum": {
+      "kendall": 0.3891625615763546,
+      "kendall_p": 0.002679200734019652,
+      "spearman": 0.5743842364532018,
+      "spearman_p": 0.0011199638724065696
+    },
+    "signed_lime_vs_sum": {
+      "kendall": 0.3399014778325123,
+      "kendall_p": 0.009294120204414674,
+      "spearman": 0.5147783251231526,
+      "spearman_p": 0.004272481974025192
+    },
+    "abs_lime_vs_mean": {
+      "kendall": 0.4088669950738915,
+      "kendall_p": 0.0015477990485178368,
+      "spearman": 0.5837438423645319,
+      "spearman_p": 0.0008865169567817506
+    },
+    "signed_lime_vs_mean": {
+      "kendall": 0.39901477832512305,
+      "kendall_p": 0.002044164558588477,
+      "spearman": 0.5758620689655172,
+      "spearman_p": 0.0010798807170136504
+    },
+    "size_vs_sum_spearman": 0.7655172413793102,
+    "size_vs_abs_lime_spearman": 0.2990147783251231,
+    "top5_shared_with_lime_positive": 2,
+    "top5_shared_with_lime_abs": 2,
+    "prob_without_lime_top5": 0.062262944877147675,
+    "prob_without_smoothgrad_top5": 0.11372146010398865,
+    "uncropped": {
+      "predicted": "mountain_bike",
+      "probability": 0.630029559135437,
+      "true_class_rank": 1
+    }
+  },
+  {
+    "image": "mousetrap.JPEG",
+    "predicted": "drumstick",
+    "probability": 0.12984439730644226,
+    "superpixels": 35,
+    "abs_lime_vs_sum": {
+      "kendall": 0.2873949579831933,
+      "kendall_p": 0.015163729863677419,
+      "spearman": 0.4383753501400561,
+      "spearman_p": 0.008436206341915426
+    },
+    "signed_lime_vs_sum": {
+      "kendall": 0.27394957983193274,
+      "kendall_p": 0.020622049971925214,
+      "spearman": 0.4159663865546219,
+      "spearman_p": 0.012944139962776767
+    },
+    "abs_lime_vs_mean": {
+      "kendall": 0.30084033613445377,
+      "kendall_p": 0.011020240921748563,
+      "spearman": 0.42072829131652667,
+      "spearman_p": 0.011845929735233008
+    },
+    "signed_lime_vs_mean": {
+      "kendall": 0.3142857142857143,
+      "kendall_p": 0.00791515454135814,
+      "spearman": 0.42605042016806727,
+      "spearman_p": 0.010712760487496779
+    },
+    "size_vs_sum_spearman": 0.7431372549019608,
+    "size_vs_abs_lime_spearman": 0.3725490196078432,
+    "top5_shared_with_lime_positive": 3,
+    "top5_shared_with_lime_abs": 3,
+    "prob_without_lime_top5": 0.0002541282447054982,
+    "prob_without_smoothgrad_top5": 0.0025877368170768023,
+    "uncropped": {
+      "predicted": "acoustic_guitar",
+      "probability": 0.12630310654640198,
+      "true_class_rank": 56
+    }
+  },
+  {
+    "image": "paintbrush.JPEG",
+    "predicted": "rule",
+    "probability": 0.23653759062290192,
+    "superpixels": 41,
+    "abs_lime_vs_sum": {
+      "kendall": 0.14878048780487804,
+      "kendall_p": 0.1705943805044018,
+      "spearman": 0.20801393728223,
+      "spearman_p": 0.19186633896565222
+    },
+    "signed_lime_vs_sum": {
+      "kendall": -0.15853658536585366,
+      "kendall_p": 0.14424831606472008,
+      "spearman": -0.225609756097561,
+      "spearman_p": 0.15610510204859745
+    },
+    "abs_lime_vs_mean": {
+      "kendall": 0.09024390243902439,
+      "kendall_p": 0.40588131588099063,
+      "spearman": 0.15644599303135892,
+      "spearman_p": 0.32867021882233344
+    },
+    "signed_lime_vs_mean": {
+      "kendall": -0.09999999999999999,
+      "kendall_p": 0.3570405459944477,
+      "spearman": -0.15331010452961674,
+      "spearman_p": 0.3385779750824269
+    },
+    "size_vs_sum_spearman": 0.6280487804878049,
+    "size_vs_abs_lime_spearman": 0.1815331010452962,
+    "top5_shared_with_lime_positive": 1,
+    "top5_shared_with_lime_abs": 3,
+    "prob_without_lime_top5": 0.07854380458593369,
+    "prob_without_smoothgrad_top5": 0.3593153655529022,
+    "uncropped": {
+      "predicted": "paintbrush",
+      "probability": 0.1372893899679184,
+      "true_class_rank": 1
+    }
+  },
+  {
+    "image": "peacock.JPEG",
+    "predicted": "peacock",
+    "probability": 0.9899845123291016,
+    "superpixels": 30,
+    "abs_lime_vs_sum": {
+      "kendall": 0.40229885057471265,
+      "kendall_p": 0.0015085970170786802,
+      "spearman": 0.5341490545050055,
+      "spearman_p": 0.0023628849486759924
+    },
+    "signed_lime_vs_sum": {
+      "kendall": 0.3977011494252874,
+      "kendall_p": 0.0017234661675702629,
+      "spearman": 0.525250278086763,
+      "spearman_p": 0.002878308555871501
+    },
+    "abs_lime_vs_mean": {
+      "kendall": 0.3471264367816092,
+      "kendall_p": 0.00667872064523695,
+      "spearman": 0.507007786429366,
+      "spearman_p": 0.004244226903126432
+    },
+    "signed_lime_vs_mean": {
+      "kendall": 0.30574712643678165,
+      "kendall_p": 0.01758088861708648,
+      "spearman": 0.45272525027808674,
+      "spearman_p": 0.012001048950604465
+    },
+    "size_vs_sum_spearman": 0.771301446051168,
+    "size_vs_abs_lime_spearman": 0.12258064516129033,
+    "top5_shared_with_lime_positive": 3,
+    "top5_shared_with_lime_abs": 3,
+    "prob_without_lime_top5": 0.5827098488807678,
+    "prob_without_smoothgrad_top5": 0.8937063813209534,
+    "uncropped": {
+      "predicted": "peacock",
+      "probability": 0.9103370308876038,
+      "true_class_rank": 1
+    }
+  },
+  {
+    "image": "piggy_bank.JPEG",
+    "predicted": "pillow",
+    "probability": 0.3406038284301758,
+    "superpixels": 35,
+    "abs_lime_vs_sum": {
+      "kendall": 0.3781512605042017,
+      "kendall_p": 0.0013967480890075075,
+      "spearman": 0.5142857142857143,
+      "spearman_p": 0.0015749443010689929
+    },
+    "signed_lime_vs_sum": {
+      "kendall": 0.23025210084033615,
+      "kendall_p": 0.05170326494210158,
+      "spearman": 0.31652661064425774,
+      "spearman_p": 0.06394787981966876
+    },
+    "abs_lime_vs_mean": {
+      "kendall": 0.12605042016806722,
+      "kendall_p": 0.28682732924443755,
+      "spearman": 0.23529411764705888,
+      "spearman_p": 0.17362204236684267
+    },
+    "signed_lime_vs_mean": {
+      "kendall": 0.24705882352941178,
+      "kendall_p": 0.03683298304601659,
+      "spearman": 0.37563025210084033,
+      "spearman_p": 0.02616902921633509
+    },
+    "size_vs_sum_spearman": 0.782687865215138,
+    "size_vs_abs_lime_spearman": 0.5363120679865361,
+    "top5_shared_with_lime_positive": 3,
+    "top5_shared_with_lime_abs": 3,
+    "prob_without_lime_top5": 0.019372086971998215,
+    "prob_without_smoothgrad_top5": 0.06812305003404617,
+    "uncropped": {
+      "predicted": "piggy_bank",
+      "probability": 0.36683404445648193,
+      "true_class_rank": 1
+    }
+  }
+]
